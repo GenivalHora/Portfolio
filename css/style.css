@@ -84,6 +84,23 @@ article {
     padding: 0;    
 }
 
+#menu-ul a {
+    text-decoration: none;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s;
+}
+
+#menu-ul a:hover, #menu-ul a:focus-visible, #menu-ul .ativo {
+    border-bottom-color: var(--dourado);
+}
+
+#menu-ul .ativo::before {
+    content: "▸" / "";
+    color: var(--dourado);
+    margin-right: 4px;
+}
+
 header {
     display: flex;
     justify-content: space-between;
