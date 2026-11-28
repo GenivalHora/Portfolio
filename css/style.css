@@ -11,6 +11,7 @@
     --peso-fonte-ativo: bold;
     --superficie: #18241E;  /*Verde Escuro 2*/
     --dourado: #D4AF37; /*Dourado*/
+    --luz: #22382C; /*Luz da floresta*/
 }
 
 html {
@@ -18,7 +19,7 @@ html {
 }
 
 body {
-    background: radial-gradient(circle at top, var(--superficie), var(--fundo) 70%);
+    background: radial-gradient(circle at top, var(--luz), var(--fundo) 70%);
     background-attachment: fixed;
     color: var(--texto);
     font-family: var(--fonte-texto);
