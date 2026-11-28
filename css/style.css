@@ -185,6 +185,17 @@ img {
     height: 1em;
 }
 
+.vaga-lume {
+    border-radius: 50%;
+    width: 6px;
+    height: 6px;
+    background-color: var(--ciano);
+    box-shadow: 0 0 10px var(--ciano);
+    position: fixed;
+    pointer-events: none;
+    animation: flutuar 3s infinite alternate;
+}
+
 @media (max-width: 600px) {
     .cartoes {
         grid-template-columns: 1fr;
@@ -238,15 +249,21 @@ a:focus-visible {
     border-radius: 2px;
 }
 
-@media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .dialogo::after { animation: none; }
-    .inventario article:hover {
-        transform: none;
-    }
-}
-
 @keyframes piscar {
     from {opacity: 1;}
     to {opacity: 0.2;}
+}
+
+@keyframes flutuar {
+    from {transform: translateY(0);}
+    to {transform: translateY(-20px);}
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .dialogo::after { animation: none; }
+    .vaga-lume { animation: none; }
+    .inventario article:hover {
+        transform: none;
+    }
 }
