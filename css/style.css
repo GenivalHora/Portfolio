@@ -194,6 +194,7 @@ img {
     position: fixed;
     pointer-events: none;
     animation: flutuar 3s infinite alternate;
+    z-index: -1;
 }
 
 @media (max-width: 600px) {
