@@ -314,6 +314,12 @@ section h2::after {
 
 .inventario article {
     transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.inventario p {
+    margin: 0 0 1rem 0;
 }
 
 .inventario article:hover {
@@ -321,9 +327,14 @@ section h2::after {
     box-shadow: 0 0 15px var(--ciano);
 }
 
+.inventario .tags {
+    margin-top: auto;
+}
+
 .inventario .botao {
     display: inline-block;
-    margin-top: 0.5rem;
+    margin-top: 0;
+    align-self: flex-start;
 }
 
 a:focus-visible {
