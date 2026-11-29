@@ -293,6 +293,20 @@ section h2::after {
     background: linear-gradient(to left, transparent, var(--dourado));
 }
 
+.capa {
+    margin: 0 0 1rem;
+    border-radius: 6px;
+    overflow: hidden;
+    border-bottom: 1px solid var(--dourado);
+}
+
+.capa img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
 .inventario article {
     transition: transform 0.3s, box-shadow 0.3s;
 }
