@@ -305,6 +305,11 @@ section h2::after {
     width: 100%;
     aspect-ratio: 16 / 9;
     object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.inventario article:hover .capa img {
+    transform: scale(1.05);
 }
 
 .inventario article {
@@ -314,6 +319,11 @@ section h2::after {
 .inventario article:hover {
     transform: translateY(-4px);
     box-shadow: 0 0 15px var(--ciano);
+}
+
+.inventario .botao {
+    display: inline-block;
+    margin-top: 0.5rem;
 }
 
 a:focus-visible {
@@ -348,4 +358,5 @@ a:focus-visible {
     .inventario article:hover {
         transform: none;
     }
+    .inventario article:hover .capa img { transform: none; }
 }
