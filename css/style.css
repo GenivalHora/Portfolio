@@ -59,6 +59,7 @@ h2 {
 
 h1, h2, h3 {
     font-family: var(--fonte-titulo);
+    font-variant-ligatures: none; 
 }
 
 a {
@@ -167,6 +168,23 @@ header {
     gap: 10px;
 }
 
+.interesses {
+    grid-template-columns: repeat(3, 1fr); /* "repita 3 vezes: 1 fatia igual" */
+}
+
+.destaque {
+    grid-column: 1 / -1;
+}
+
+.foto-destaque {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+}
+
 .logo {
     font-family: var(--fonte-titulo);
     color: var(--dourado);
@@ -241,9 +259,29 @@ img {
     animation: piscar 1s infinite alternate;
 }
 
-.icone {
-    font-size: 2rem;
-    display: block;
+.icone-pixel {
+    display: block;            
+    width: 40px;
+    height: 40px;
+    background-color: var(--ciano);
+    mask-size: contain;
+    mask-repeat: no-repeat;
+}
+
+.icone-codigo {
+    mask-image: url("https://cdn.jsdelivr.net/npm/pixelarticons@2.4.2/svg/code.svg");
+}
+
+.icone-controle {
+    mask-image: url("https://cdn.jsdelivr.net/npm/pixelarticons@2.4.2/svg/gamepad.svg");
+}
+
+.icone-monitor {
+    mask-image: url("https://cdn.jsdelivr.net/npm/pixelarticons@2.4.2/svg/monitor.svg");
+}
+
+.icone-circuito {
+    mask-image: url("https://cdn.jsdelivr.net/npm/pixelarticons@2.4.2/svg/circuit-board.svg");
 }
 
 .tags {
