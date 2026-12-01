@@ -168,8 +168,8 @@ header {
     gap: 10px;
 }
 
-.interesses {
-    grid-template-columns: repeat(3, 1fr); /* "repita 3 vezes: 1 fatia igual" */
+.interesses, .formacao {
+    grid-template-columns: repeat(3, 1fr);
 }
 
 .destaque {
@@ -181,6 +181,16 @@ header {
     width: 100%;
     aspect-ratio: 16 / 9;
     object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+}
+
+.foto-formacao {
+    display: block;
+    width: 100%;
+    height: 8rem;
+    object-fit: contain;
+    background-color: var(--superficie);
     border-radius: 4px;
     margin-bottom: 0.5rem;
 }
