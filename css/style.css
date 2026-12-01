@@ -374,16 +374,37 @@ section h2::after {
 }
 
 .inventario .tags {
-    margin-top: auto;
+    margin-top: 0;
 }
 
 .inventario .botao {
     display: inline-block;
     margin-top: 0;
     align-self: flex-start;
+    flex-shrink: 0;
 }
 
-a:focus-visible {
+.cartao-topo {
+    display: flex;                   
+    justify-content: space-between;  
+    align-items: flex-start;         
+    gap: 1rem;                       
+    margin-bottom: 1rem;             
+}
+
+.inventario {
+    align-items: start;
+}
+
+.inventario summary {
+    font-family: var(--fonte-codigo);
+    font-size: 1.1rem;
+    color: var(--ciano);
+    cursor: pointer;
+    margin-bottom: 0.75rem;
+}
+
+a:focus-visible, summary:focus-visible {
     outline: 2px solid var(--dourado);
     outline-offset: 3px;
     border-radius: 2px;

@@ -28,13 +28,8 @@
                 <figure class="capa">
                     <img src="assets/img/projeto-mare-segura.jpg" alt="Protótipo do totem com tela, quatro botões e duas lâmpadas" loading="lazy">
                 </figure>
-                <span class="icone" aria-hidden="true">🦈</span>
-                <h2>Maré Segura</h2>
-                <p>A ideia veio de um dos integrantes da equipe, que pensou nos ataques de tubarão nas praias da região de Recife. Ele compartilhou com o pessoal, e chegamos a um consenso: usar o nosso projeto para ajudar na prevenção dos riscos que um indivíduo corre no mar.</p>
-                <p>O totem mostra as condições do mar na orla do Recife numa tela de notebook. Ele recebe os dados por Wi-Fi num ESP32 e tem duas lâmpadas: a amarela indica atenção, e a vermelha, risco. Para navegar, são 4 botões: dois de direção (esquerda e direita), o Select, para ver as informações de um determinado totem, e o Home, para voltar ao totem principal da região. Quando os dados estão desatualizados, ele avisa, para não passar uma falsa sensação de segurança.</p>
-                <p>A minha função no projeto é desenvolver o circuito completo. Aprendi a montar o circuito das lâmpadas com o relé do Arduino: ele funciona como duas pontes, que fecham e abrem conforme a situação, acendendo uma ou outra lâmpada, ou apagando as duas.</p>
-                <p>A lâmpada amarela ainda não acende. Testamos os outros componentes com um código de teste, e todos respondem, menos ela. Vamos apresentar o projeto na Mostra TechDesign, em 12 de dezembro de 2026.</p>
-                <ul class="tags">
+                <div class="cartao-topo">
+                    <ul class="tags">
                     <li><img src="https://cdn.simpleicons.org/arduino/00878F" alt="">Arduino</li>
                     <li><img src="https://cdn.simpleicons.org/espressif/E7352C" alt="">ESP32</li>
                     <li><img src="https://cdn.simpleicons.org/html5/E34F26" alt="">HTML</li>
@@ -44,23 +39,39 @@
                     <li><img src="https://cdn.simpleicons.org/cplusplus/00599C" alt="">C++</li>
                 </ul>
                 <a class="botao" target="_blank" rel="noopener" href="https://github.com/emmanuelsantana-cesar/cesar-maresegura">Ver no GitHub</a>
+                </div>
+                <h2>Maré Segura</h2>
+                <p>Totem que monitora a maré em tempo real na orla do Recife, para prevenir os riscos no mar, como os ataques de tubarão. A minha função é desenvolver o circuito completo.</p>
+                <details>
+                    <summary>Ver mais</summary>
+                    <p>A ideia veio de um dos integrantes da equipe, que pensou nos ataques de tubarão nas praias da região de Recife. Ele compartilhou com o pessoal, e chegamos a um consenso: usar o nosso projeto para ajudar na prevenção dos riscos que um indivíduo corre no mar.</p>
+                    <p>O totem mostra as condições do mar na orla do Recife numa tela de notebook. Ele recebe os dados por Wi-Fi num ESP32 e tem duas lâmpadas: a amarela indica atenção, e a vermelha, risco. Para navegar, são 4 botões: dois de direção (esquerda e direita), o Select, para ver as informações de um determinado totem, e o Home, para voltar ao totem principal da região. Quando os dados estão desatualizados, ele avisa, para não passar uma falsa sensação de segurança.</p>
+                    <p>A minha função no projeto é desenvolver o circuito completo. Aprendi a montar o circuito das lâmpadas com o relé do Arduino: ele funciona como duas pontes, que fecham e abrem conforme a situação, acendendo uma ou outra lâmpada, ou apagando as duas.</p>
+                    <p>A lâmpada amarela ainda não acende. Testamos os outros componentes com um código de teste, e todos respondem, menos ela. Vamos apresentar o projeto na Mostra TechDesign, em 12 de dezembro de 2026.</p>
+                </details>
             </article>
             <article>
                 <figure class="capa">
                     <img src="assets/img/projeto-cofre-seguro.jpg" alt="Ilustração de um cofre com cadeado, cercado por categorias de serviços e por um balão do agente de IA." loading="lazy">
                 </figure>
-                <span class="icone" aria-hidden="true">🔐</span>
-                <h2>CofreSeguro</h2>
-                <p>Foi um projeto da disciplina de Fundamentos da Programação (FP), em que toda a turma teve que criar um sistema CofreSeguro. Ele resolve um problema de cibersegurança: a repetição de senhas para tudo. Se alguém descobre a senha de um usuário, pode acessar tudo o que está ligado a ela. O cofre gera senhas fortes e aleatórias para cada serviço, o que dificulta os ataques.</p>
-                <p>Eu criei a busca por trecho: em vez de digitar o nome inteiro do serviço, o usuário digita só um pedaço, e o sistema lista as credenciais que combinam.</p>
-                <p>Aprendi a comparar um pedaço de texto com outro em Python, percorrendo a lista de serviços armazenados no cofre. Depois, usei a função de listar credenciais, criada por um dos meus colegas, para mostrar todas as informações das credenciais ligadas ao trecho.</p>
-                <ul class="tags">
+                <div class="cartao-topo">
+                    <ul class="tags">
                     <li><img src="https://cdn.simpleicons.org/python/3776AB" alt="">Python</li>
                     <li><span aria-hidden="true">📄</span>CSV</li>
                     <li><span aria-hidden="true">🔑</span>Criptografia</li>
                     <li><span aria-hidden="true">🤖</span>Agente IA</li>
                 </ul>
                 <a class="botao" target="_blank" rel="noopener" href="https://github.com/rps4-school/fp-cofreSeguro">Ver no GitHub</a>
+
+                </div>
+                <h2>CofreSeguro</h2>
+                <p>Gerenciador de senhas que gera senhas fortes e aleatórias para cada serviço. Eu criei a busca por trecho: o usuário digita só um pedaço do nome do serviço, em vez do nome inteiro.</p>
+                <details>
+                    <summary>Ver mais</summary>
+                    <p>Foi um projeto da disciplina de Fundamentos da Programação (FP), em que toda a turma teve que criar um sistema CofreSeguro. Ele resolve um problema de cibersegurança: a repetição de senhas para tudo. Se alguém descobre a senha de um usuário, pode acessar tudo o que está ligado a ela. O cofre gera senhas fortes e aleatórias para cada serviço, o que dificulta os ataques.</p>
+                    <p>Eu criei a busca por trecho: em vez de digitar o nome inteiro do serviço, o usuário digita só um pedaço, e o sistema lista as credenciais que combinam.</p>
+                    <p>Aprendi a comparar um pedaço de texto com outro em Python, percorrendo a lista de serviços armazenados no cofre. Depois, usei a função de listar credenciais, criada por um dos meus colegas, para mostrar todas as informações das credenciais ligadas ao trecho.</p>
+                </details>
             </article>
         </div>
     </main>
