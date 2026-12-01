@@ -185,6 +185,38 @@ header {
     margin-bottom: 0.5rem;
 }
 
+.linha-tempo {
+    list-style: none;                      
+    padding: 1rem 0 0;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 0.5rem;
+    border-top: 2px dashed var(--dourado);
+}
+
+.parada {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.25rem;
+}
+
+.marco {
+    font-family: var(--fonte-codigo);
+    font-size: 1.25rem;
+    color: var(--dourado);
+}
+
+.parada .icone-pixel {
+    background-color: var(--texto);
+}
+
+.atual .icone-pixel {
+    background-color: var(--ciano);
+    filter: drop-shadow(0 0 6px var(--ciano)); /* brilho que segue o DESENHO */
+}
+
 .logo {
     font-family: var(--fonte-titulo);
     color: var(--dourado);
@@ -284,6 +316,26 @@ img {
     mask-image: url("https://cdn.jsdelivr.net/npm/pixelarticons@2.4.2/svg/circuit-board.svg");
 }
 
+.icone-pessoas {
+    mask-image: url("https://cdn.jsdelivr.net/npm/pixelarticons@2.4.2/svg/users.svg");
+}
+
+.icone-terminal {
+    mask-image: url("https://cdn.jsdelivr.net/npm/pixelarticons@2.4.2/svg/terminal.svg");
+}
+
+.icone-professor {
+    mask-image: url("https://cdn.jsdelivr.net/npm/pixelarticons@2.4.2/svg/teach.svg");
+}
+
+.icone-faculdade {
+    mask-image: url("https://cdn.jsdelivr.net/npm/pixelarticons@2.4.2/svg/university.svg");
+}
+
+.icone-bandeira {
+    mask-image: url("https://cdn.jsdelivr.net/npm/pixelarticons@2.4.2/svg/flag.svg");
+}
+
 .tags {
     display: flex;
     flex-wrap: wrap;
@@ -342,6 +394,10 @@ footer {
 @media (max-width: 600px) {
     .cartoes {
         grid-template-columns: 1fr;
+    }
+
+    .linha-tempo {
+        grid-template-columns: repeat(3, 1fr); /* no celular: 2 fileiras de 3 */
     }
 
     h1 {
