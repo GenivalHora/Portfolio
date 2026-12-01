@@ -4,9 +4,9 @@
     --ciano: #38BDF8; /*Ciano*/
     --links: var(--ciano);
     --fundo: #0F1612; /*Verde Escuro*/
-    --fonte-titulo: 'Cinzel', Georgia, serif; /*Fonte Título*/
-    --fonte-texto: 'Plus Jakarta Sans', "Segoe UI", Arial, sans-serif; /*Fonte Texto*/
-    --fonte-codigo: 'JetBrains Mono', Consolas, monospace; /*Fonte Código*/
+    --fonte-titulo: 'Pixelify Sans', "Courier New", monospace; /*Fonte Título*/
+    --fonte-texto: 'Atkinson Hyperlegible', "Segoe UI", Arial, sans-serif; /*Fonte Texto*/
+    --fonte-codigo: 'VT323', Consolas, monospace; /*Fonte Código*/
     --borda: 1px solid var(--dourado); /*Dourado*/
     --peso-fonte-ativo: bold;
     --superficie: #18241E;  /*Verde Escuro 2*/
@@ -210,7 +210,7 @@ img {
 
 .tags li {
     font-family: var(--fonte-codigo);
-    font-size: 0.75rem;
+    font-size: 1rem;
     color: var(--ciano);
     border: 1px solid var(--ciano);
     border-radius: 4px;
