@@ -134,13 +134,11 @@ main {
 #menu-ul a {
     color: var(--texto-secundario);
     text-decoration: none;
-    padding-bottom: 4px;
-    border-bottom: 2px solid transparent;
-    transition: border-color 0.3s;
+    transition: color 0.3s;
 }
 
 #menu-ul a:hover, #menu-ul a:focus-visible, #menu-ul .ativo {
-    border-bottom-color: var(--dourado);
+    color: var(--texto);
 }
 
 #menu-ul a::before {
