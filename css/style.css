@@ -375,6 +375,37 @@ img {
     gap: 0.3rem;
 }
 
+.equipamentos {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.equipamentos li {
+    background-color: var(--fundo);
+    border: 1px solid var(--luz);
+    border-radius: 4px;
+    padding: 0.5rem 0.75rem;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.equipamentos img {
+    width: 1.5em;
+    height: 1.5em;
+}
+
+.usado-em {
+    font-family: var(--fonte-codigo);
+    color: var(--texto-secundario);
+    font-size: 1.1rem;
+    width: 100%;
+}
+
 .tags img {
     width: 1em;
     height: 1em;
@@ -411,7 +442,7 @@ footer {
 }
 
 @media (max-width: 600px) {
-    .cartoes {
+    .cartoes, .equipamentos {
         grid-template-columns: 1fr;
     }
 
