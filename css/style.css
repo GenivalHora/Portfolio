@@ -132,6 +132,7 @@ main {
 }
 
 #menu-ul a {
+    color: var(--texto-secundario);
     text-decoration: none;
     padding-bottom: 4px;
     border-bottom: 2px solid transparent;
@@ -142,11 +143,14 @@ main {
     border-bottom-color: var(--dourado);
 }
 
-#menu-ul .ativo::before {
+#menu-ul a::before {
     content: "▸" / "";
     color: var(--dourado);
     margin-right: 4px;
+    opacity: 0;
 }
+
+#menu-ul a:hover::before, #menu-ul a:focus-visible::before, #menu-ul .ativo::before { opacity: 1;}
 
 header {
     display: flex;
