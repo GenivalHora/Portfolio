@@ -236,6 +236,13 @@ header {
     text-decoration: none;
 }
 
+.status {
+    font-family: var(--fonte-codigo);   
+    font-size: 1rem;
+    color: var(--texto-secundario);     
+    text-transform: uppercase;
+}
+
 .tela-titulo {
     text-align: center;
     padding: 2rem 1rem;
