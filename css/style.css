@@ -4,7 +4,7 @@
     --ciano: #38BDF8; /*Ciano*/
     --links: var(--ciano);
     --fundo: #0F1612; /*Verde Escuro*/
-    --fonte-titulo: 'Pixelify Sans', "Courier New", monospace; /*Fonte Título*/
+    --fonte-titulo: 'Jersey 15', "Courier New", monospace; /*Fonte Título*/
     --fonte-texto: 'Atkinson Hyperlegible', "Segoe UI", Arial, sans-serif; /*Fonte Texto*/
     --fonte-codigo: 'VT323', Consolas, monospace; /*Fonte Código*/
     --borda: 1px solid var(--dourado); /*Dourado*/
@@ -49,17 +49,25 @@ body::after {
 
 h1 {
     color: var(--dourado);
-    font-size: 2rem;
+    font-size: 2.8125rem;
 }
 
 h2 {
     color: var(--dourado);
-    font-size: 1.5rem;
+    font-size: 1.875rem;
 }
 
-h1, h2, h3 {
+h1, h2 {
     font-family: var(--fonte-titulo);
+    font-weight: 400;
+    letter-spacing: 0.03em;
     font-variant-ligatures: none; 
+}
+
+h3 {
+    font-family: var(--fonte-texto);
+    font-weight: 700;
+    font-size: 1.125rem;
 }
 
 a {
@@ -232,7 +240,8 @@ header {
 .logo {
     font-family: var(--fonte-titulo);
     color: var(--dourado);
-    font-size: 1.25rem;
+    font-size: 1.875rem;
+    letter-spacing: 0.03em;
     text-decoration: none;
 }
 
@@ -249,7 +258,7 @@ header {
 }
 
 .tela-titulo h1 {
-    font-size: 3rem;
+    font-size: 3.75rem;
 }
 
 .subtitulo {
@@ -269,6 +278,8 @@ header {
     border-radius: 4px;
     color: var(--dourado);
     font-family: var(--fonte-titulo);
+    font-size: 1.2rem;
+    letter-spacing: 0.03em;
     text-decoration: none;
     transition: background-color 0.3s, color 0.3s;
 }
@@ -451,15 +462,15 @@ footer {
     }
 
     h1 {
-        font-size: 1.5rem;
+        font-size: 1.875rem;
     }
 
     h2 {
-        font-size: 1.2rem;
+        font-size: 1.5rem;
     }
 
     .tela-titulo h1 {
-        font-size: 2rem;
+        font-size: 2.8125rem;
     }
 }
 
@@ -586,6 +597,86 @@ a:focus-visible, summary:focus-visible {
         transform: none;
     }
     .inventario article:hover .capa img { transform: none; }
-        .slot:hover .seta, .slot:focus-within .seta { animation: none; }
+    .slot:hover .seta, .slot:focus-within .seta { animation: none; }
     .slot:hover h2, .slot:focus-within h2 { animation: none; }
+}
+
+/* Organização interna dos cards em Sobre mim */
+.slot .cartoes {
+    gap: 1rem;
+}
+
+.slot article {
+    margin: 0;
+    padding: 1rem 1.15rem;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.slot article h3 {
+    margin: 0;
+    line-height: 1.3;
+}
+
+.slot article p {
+    margin: 0;
+    line-height: 1.55;
+}
+
+.cartao-titulo {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.cartao-titulo .icone-pixel {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.formacao .foto-formacao {
+    margin-bottom: 0.25rem;
+    padding: 0.35rem;
+    box-sizing: border-box;
+}
+
+.interesses .destaque {
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 1.25rem;
+    align-items: center;
+}
+
+.interesses .destaque .foto-destaque {
+    margin-bottom: 0;
+    height: 100%;
+    aspect-ratio: 4 / 3;
+}
+
+.destaque-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.slot .equipamentos {
+    gap: 0.75rem;
+    margin: 0;
+}
+
+.slot .equipamentos li {
+    padding: 0.75rem 1rem;
+}
+
+@media (max-width: 700px) {
+    .interesses .destaque {
+        grid-template-columns: 1fr;
+    }
+
+    .interesses .destaque .foto-destaque {
+        aspect-ratio: 16 / 9;
+    }
 }
